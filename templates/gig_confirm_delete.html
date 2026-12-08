@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Delete gig{% endblock %}
+
+{% block content %}
+<nav aria-label="Breadcrumb" class="container mt-3">
+ <ol class="breadcrumb mb-0">
+  <li class="breadcrumb-item"><a href="{% url 'index' %}">Home</a></li>
+  <li class="breadcrumb-item"><a href="{% url 'gig_list' %}">Gig Feed</a></li>
+  <li class="breadcrumb-item active" aria-current="page">Delete gig</li>
+ </ol>
+</nav>
+<section class="container my-4" aria-labelledby="delete-heading">
+ <div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-7">
+  <h1 id="delete-heading" class="section-title">Delete gig</h1>
+  <form method="post" action="{% url 'gig_delete' gig.pk %}" class="card p-4">
+   {% csrf_token %}
+   <p>Delete <strong>{{ gig.name }}</strong> at {{ gig.venue.name }} on <time datetime="{{ gig.date|date:'Y-m-d' }}">{{ gig.date|date:"D j M Y" }}</time>? This permanently removes the gig and its lineup.</p>
+   <div class="d-flex flex-wrap gap-2">
+    <button type="submit" class="btn btn-danger">Delete gig</button>
+    <a href="{% url 'gig_list' %}" class="btn btn-outline-secondary">Cancel</a>
+   </div>
+  </form>
+ </div></div>
+</section>
+{% endblock %}

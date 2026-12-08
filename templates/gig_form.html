@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}{% if gig %}Edit gig{% else %}Add gig{% endif %}{% endblock %}
+
+{% block content %}
+<nav aria-label="Breadcrumb" class="container mt-3">
+ <ol class="breadcrumb mb-0">
+  <li class="breadcrumb-item"><a href="{% url 'index' %}">Home</a></li>
+  <li class="breadcrumb-item"><a href="{% url 'gig_list' %}">Gig Feed</a></li>
+  <li class="breadcrumb-item active" aria-current="page">{% if gig %}Edit gig{% else %}Add gig{% endif %}</li>
+ </ol>
+</nav>
+<section class="container my-4" aria-labelledby="gig-heading">
+ <div class="row justify-content-center"><div class="col-12 col-md-10 col-lg-7">
+  <h1 id="gig-heading" class="section-title">{% if gig %}Edit {{ gig.name }}{% else %}Add gig{% endif %}</h1>
+  <form method="post" class="card p-4">
+   {% csrf_token %}
+   {% if form.non_field_errors %}
+    <div class="alert alert-danger" role="alert">{{ form.non_field_errors }}</div>
+   {% endif %}
+   {% for field in form %}
+    <div class="mb-3">
+     <label for="{{ field.id_for_label }}" class="form-label">{{ field.label }}{% if not field.field.required %} (optional){% endif %}</label>
+     {{ field }}
+     {% if field.help_text %}<div class="form-text" id="{{ field.auto_id }}_helptext">{{ field.help_text }}</div>{% endif %}
+     {% if field.errors %}
+      <ul id="{{ field.auto_id }}_error" class="text-danger mb-0" role="alert">
+       {% for error in field.errors %}<li>{{ error }}</li>{% endfor %}
+      </ul>
+     {% endif %}
+    </div>
+   {% endfor %}
+   <fieldset class="mb-4">
+    <legend class="h4">Band lineup</legend>
+    {{ lineup_formset.management_form }}
+    <datalist id="lineup-roles">
+     <option value="Headliner"></option>
+     <option value="Opening Act"></option>
+    </datalist>
+    {% if lineup_formset.non_form_errors %}
+     <div class="alert alert-danger" role="alert">{{ lineup_formset.non_form_errors }}</div>
+    {% endif %}
+    <div id="lineup-rows">
+     {% for row in lineup_formset %}
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3 mb-3 pb-3 border-bottom">
+       {{ row.as_div }}
+      </div>
+     {% endfor %}
+    </div>
+    <template id="lineup-empty-row">
+     <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-4 g-3 mb-3 pb-3 border-bottom">
+      {{ lineup_formset.empty_form.as_div }}
+     </div>
+    </template>
+    <button type="button" id="lineup-add" class="btn btn-brand-outline btn-sm" hidden>Add another band</button>
+   </fieldset>
+   <div class="d-flex flex-wrap gap-2">
+    <button type="submit" class="btn btn-brand">{% if gig %}Save changes{% else %}Add gig{% endif %}</button>
+    <a href="{% url 'gig_list' %}" class="btn btn-outline-secondary">Cancel</a>
+   </div>
+  </form>
+ </div></div>
+</section>
+<script src="{% static 'soundwave/lineup.js' %}" defer></script>
+{% endblock %}

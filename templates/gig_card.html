@@ -1,0 +1,25 @@
+{% load static %}
+<article class="col-12 col-md-6 col-lg-4">
+ <div class="card gig-card h-100">
+  <img class="gig-photo card-img-top" src="{% static photo %}" alt="" loading="lazy">
+  <div class="card-body p-4">
+   {% if gig.genre %}<span class="genre-badge mb-2">{{ gig.genre.genre_name }}</span>{% endif %}
+   <h3 class="card-title h5">{{ gig.name }}</h3>
+   {% for slot in gig.lineup %}
+    {% if slot.band.name != gig.name %}<p class="card-text mb-1">{{ slot.band.name }}</p>{% endif %}
+   {% endfor %}
+   <p class="card-text mb-1"><a href="{% url 'venue_list' %}#venue-{{ gig.venue.pk }}">{{ gig.venue.name }}</a></p>
+   <p class="card-text">
+    <time datetime="{{ gig.date|date:'Y-m-d' }}">{{ gig.date|date:"D j M Y" }}</time>{% if gig.price != None %} &middot; EGP {{ gig.price|floatformat:2 }}{% endif %}
+   </p>
+   <a class="btn btn-brand-outline btn-sm" href="{% url 'booking_request' %}?venue={{ gig.venue.pk }}">Request a similar slot</a>
+   {% if can_manage %}
+    <p class="card-text mt-3 mb-1">Status &middot; {{ gig.status|capfirst }}</p>
+    <div class="d-flex flex-wrap gap-2">
+     <a class="btn btn-outline-secondary btn-sm" href="{% url 'gig_edit' gig.pk %}" aria-label="Edit {{ gig.name }}">Edit</a>
+     <a class="btn btn-outline-danger btn-sm" href="{% url 'gig_delete' gig.pk %}" aria-label="Delete {{ gig.name }}">Delete</a>
+    </div>
+   {% endif %}
+  </div>
+ </div>
+</article>

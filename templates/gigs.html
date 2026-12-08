@@ -1,0 +1,57 @@
+{% extends "base.html" %}
+
+{% block title %}Gig Feed{% endblock %}
+
+{% block content %}
+<nav aria-label="Breadcrumb" class="container mt-3">
+ <ol class="breadcrumb mb-0"><li class="breadcrumb-item"><a href="{% url 'index' %}">Home</a></li><li class="breadcrumb-item active" aria-current="page">Gig Feed</li></ol>
+</nav>
+<section class="container my-4" aria-labelledby="feed">
+ <h1 id="feed" class="section-title">Gig Feed</h1>
+ {% for message in messages %}
+  <p class="alert alert-success" role="status">{{ message }}</p>
+ {% endfor %}
+ {% if request.user.is_active and request.user.is_staff %}
+  <p><a href="{% url 'gig_add' %}" class="btn btn-brand">Add gig</a></p>
+ {% endif %}
+ <form class="row g-3 mb-4" action="{% url 'gig_list' %}" method="get" aria-label="Filter gigs">
+  {% if query %}<input type="hidden" name="q" value="{{ query }}">{% endif %}
+  <div class="col-12 col-md-3">
+   <label for="f-genre" class="form-label">Genre</label>
+   <select id="f-genre" name="genre" class="form-select">
+    <option value="">All genres</option>
+    {% for genre in genres %}
+     <option value="{{ genre.genre_name }}"{% if selected_genre == genre.genre_name %} selected{% endif %}>{{ genre.genre_name }}</option>
+    {% endfor %}
+   </select>
+  </div>
+  <div class="col-12 col-md-3">
+   <label for="f-venue" class="form-label">Venue</label>
+   <select id="f-venue" name="venue" class="form-select">
+    <option value="">All venues</option>
+    {% for venue in venues %}
+     <option value="{{ venue.name }}"{% if selected_venue == venue.name %} selected{% endif %}>{{ venue.name }}</option>
+    {% endfor %}
+   </select>
+  </div>
+  <div class="col-12 col-md-3">
+   <label for="f-date" class="form-label">From date</label>
+   <input id="f-date" name="date" type="date" class="form-control" value="{{ from_date }}"{% if filter_error %} aria-invalid="true" aria-describedby="date-error"{% endif %}>
+   {% if filter_error %}<p id="date-error" class="text-danger" role="alert">{{ filter_error }}</p>{% endif %}
+  </div>
+  <div class="col-12 col-md-3 d-flex align-items-end"><button class="btn btn-brand w-100" type="submit">Apply filters</button></div>
+ </form>
+ <div class="row g-4">
+  {% for gig in gigs %}
+   {% cycle 'soundwave/images/pexels-hans-eiskonen-3333610-15260791.jpg' 'soundwave/images/pexels-theshuttervision-11974580.jpg' 'soundwave/images/pexels-cottonbro-9419405.jpg' 'soundwave/images/pexels-aleksandr-neplokhov-486399-2601189.jpg' as gig_photo silent %}
+   {% if request.user.is_active and request.user.is_staff %}
+    {% include "gig_card.html" with gig=gig photo=gig_photo can_manage=True only %}
+   {% else %}
+    {% include "gig_card.html" with gig=gig photo=gig_photo only %}
+   {% endif %}
+  {% empty %}
+   <p>{% if query or selected_genre or selected_venue or from_date %}No gigs match your search and filters. <a href="{% url 'gig_list' %}">Show all gigs</a>{% else %}No gigs are listed yet.{% endif %}</p>
+  {% endfor %}
+ </div>
+</section>
+{% endblock %}

@@ -1,0 +1,48 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>{% block title %}Home{% endblock %} | SoundWave City</title>
+<link href="{% static 'css/bootstrap.min.css' %}" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'soundwave/styles.css' %}">
+</head>
+<body>
+<header>
+<a class="visually-hidden-focusable skip-link" href="#main">Skip to main content</a>
+<nav class="navbar navbar-expand-lg bg-body-tertiary" aria-label="Main navigation">
+ <div class="container">
+  <div class="d-flex align-items-center gap-2">
+   <a class="navbar-brand m-0" href="{% url 'index' %}"><img src="{% static 'soundwave/images/logo.svg' %}" alt="SoundWave City - go to homepage" width="40" height="40"></a>
+   <span class="brand-name">SoundWave City</span>
+  </div>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+  <div class="collapse navbar-collapse" id="mainNav">
+   <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+    <li class="nav-item"><a class="nav-link{% if request.resolver_match.url_name == 'index' %} active{% endif %}" href="{% url 'index' %}"{% if request.resolver_match.url_name == 'index' %} aria-current="page"{% endif %}>Home</a></li>
+    <li class="nav-item"><a class="nav-link{% if request.resolver_match.url_name == 'gig_list' %} active{% endif %}" href="{% url 'gig_list' %}"{% if request.resolver_match.url_name == 'gig_list' %} aria-current="page"{% endif %}>Gig Feed</a></li>
+    <li class="nav-item"><a class="nav-link{% if request.resolver_match.url_name == 'venue_list' %} active{% endif %}" href="{% url 'venue_list' %}"{% if request.resolver_match.url_name == 'venue_list' %} aria-current="page"{% endif %}>Venues</a></li>
+    <li class="nav-item"><a class="nav-link{% if request.resolver_match.url_name == 'booking_request' %} active{% endif %}" href="{% url 'booking_request' %}"{% if request.resolver_match.url_name == 'booking_request' %} aria-current="page"{% endif %}>Book a Gig</a></li>
+   </ul>
+   <form class="d-flex ms-lg-3" role="search" action="{% url 'gig_list' %}" method="get">
+    <label for="site-search" class="visually-hidden">Search bands, venues or genres</label>
+    <input class="form-control me-2" id="site-search" type="search" name="q" value="{{ query }}" placeholder="Search gigs">
+    <button class="btn btn-brand" type="submit">Search</button>
+   </form>
+  </div>
+ </div>
+</nav>
+</header>
+<main id="main">
+{% block content %}{% endblock %}
+</main>
+<footer class="py-4 mt-5 border-top">
+ <div class="container text-center small">
+  <p class="mb-1">&copy; 2026 SoundWave City &middot; City Live Music Association</p>
+  <p class="mb-0"><a href="{% url 'booking_request' %}#help">Help &amp; FAQ</a></p>
+ </div>
+</footer>
+<script src="{% static 'js/bootstrap.bundle.min.js' %}"></script>
+</body>
+</html>

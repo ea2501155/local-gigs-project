@@ -1,0 +1,2300 @@
+[
+  {
+    "model": "directory_app.genre",
+    "pk": "3c0cd432-1a09-4038-95c8-27c29528748c",
+    "fields": {
+      "genre_name": "Mahraganat",
+      "description": "High-energy Egyptian electro-shaabi street music blending heavy digital beats, autotuned vocals, and Cairo neighborhood storytelling.",
+      "country": "Egypt"
+    }
+  },
+  {
+    "model": "directory_app.genre",
+    "pk": "4c5f5ea7-dcd1-47de-a747-04d34995e349",
+    "fields": {
+      "genre_name": "Egyptian Indie Rock",
+      "description": "Alternative and indie rock sung in Egyptian Arabic, fusing Western guitar riffs with local urban poetry from Cairo and Alexandria.",
+      "country": "Egypt"
+    }
+  },
+  {
+    "model": "directory_app.genre",
+    "pk": "edc91431-b9ef-44be-8671-61a0147df135",
+    "fields": {
+      "genre_name": "Shaabi Classic",
+      "description": "Traditional working-class Egyptian street music featuring accordion, tabla, mizmar, and soulful vocals celebrating everyday life.",
+      "country": "Egypt"
+    }
+  },
+  {
+    "model": "directory_app.genre",
+    "pk": "3d131d5a-2819-4f0e-b34c-cd88316899fe",
+    "fields": {
+      "genre_name": "Nubian Fusion",
+      "description": "Rhythmic melodies from Aswan and Upper Egypt combining traditional duff drums and pentatonic scales with modern jazz and funk.",
+      "country": "Egypt"
+    }
+  },
+  {
+    "model": "directory_app.genre",
+    "pk": "f7da198a-9931-4c0d-b05e-6ac866770520",
+    "fields": {
+      "genre_name": "Sufi Electronica",
+      "description": "Hypnotic ambient and electronic beats layered with traditional Egyptian Sufi dhikr chants, ney flutes, and mystic poetry.",
+      "country": "Egypt"
+    }
+  },
+  {
+    "model": "directory_app.genre",
+    "pk": "dbe018ac-9584-4bd6-9fb5-0531c071a7d0",
+    "fields": {
+      "genre_name": "Oriental Jazz",
+      "description": "Sophisticated fusion of classic jazz improvisation with Arabic maqamat, quarter-tone saxophone, oud, and qanun.",
+      "country": "Egypt"
+    }
+  },
+  {
+    "model": "directory_app.genre",
+    "pk": "ea9c0e52-bad8-4bed-b900-f859d35548c0",
+    "fields": {
+      "genre_name": "Arabic Hip-Hop & Trap",
+      "description": "Modern Egyptian rap and trap beats reflecting the pulse of youth culture across Cairo, Giza, and Alexandria.",
+      "country": "Egypt"
+    }
+  },
+  {
+    "model": "directory_app.genre",
+    "pk": "16e97cb9-9ce7-42c3-9bc6-abc2b4832a4c",
+    "fields": {
+      "genre_name": "Sinai Desert Blues",
+      "description": "Acoustic and electric Bedouin-inspired guitar grooves born around the campfires and mountains of Dahab and Saint Catherine.",
+      "country": "Egypt"
+    }
+  },
+  {
+    "model": "directory_app.genre",
+    "pk": "0c78d048-46ef-4a3f-bd74-09547d0909e0",
+    "fields": {
+      "genre_name": "Alexandrian Alternative",
+      "description": "Coastal indie pop, surf rock, and synth-wave shaped by the Mediterranean breeze and artistic heritage of Alexandria.",
+      "country": "Egypt"
+    }
+  },
+  {
+    "model": "directory_app.genre",
+    "pk": "6025bc28-7792-4c9d-9265-3487b8291770",
+    "fields": {
+      "genre_name": "Maqam Prog Metal",
+      "description": "Heavy progressive metal incorporating Pharaonic themes, oriental scales, darbouka polyrhythms, and electric oud.",
+      "country": "Egypt"
+    }
+  },
+  {
+    "model": "directory_app.genre",
+    "pk": "e0656024-a8d1-4043-8a4c-fcf77a54a731",
+    "fields": {
+      "genre_name": "Tarab Revival",
+      "description": "Neo-classical Egyptian orchestral music paying homage to the Golden Age of Umm Kulthum, Abdel Halim Hafez, and Mohammed Abdel Wahab.",
+      "country": "Egypt"
+    }
+  },
+  {
+    "model": "directory_app.genre",
+    "pk": "66331bd4-1578-4b03-a2e3-8cc803ab88f6",
+    "fields": {
+      "genre_name": "Red Sea Reggae",
+      "description": "Laid-back roots reggae and dub infused with Egyptian percussion and coastal vibes from Hurghada, El Gouna, and Marsa Alam.",
+      "country": "Egypt"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "ce90e462-4b5c-4978-8378-323c278367a7",
+    "fields": {
+      "email": "ahmed.elmasry@nilemail.eg",
+      "first_name": "Ahmed",
+      "last_name": "El-Masry",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt01x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_01_ahmed.jpg",
+      "about": "Cairo-based music promoter and vinyl collector obsessed with Zamalek underground gigs.",
+      "birth_date": "1992-03-14"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "00932621-ce4f-47bd-a01e-71a1996cd95d",
+    "fields": {
+      "email": "nour.elsherif@cairobeats.eg",
+      "first_name": "Nour",
+      "last_name": "El-Sherif",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt02x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_02_nour.jpg",
+      "about": "Graphic designer and indie rock photographer living in Maadi. Always front row at El Sawy.",
+      "birth_date": "1996-07-22"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "94e55e01-702b-4591-89fb-1426cfecf701",
+    "fields": {
+      "email": "youssef.abdelrahman@alexsound.eg",
+      "first_name": "Youssef",
+      "last_name": "Abdelrahman",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt03x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_03_youssef.jpg",
+      "about": "Sound engineer from Alexandria specializing in live coastal amphitheatre acoustics.",
+      "birth_date": "1990-11-05"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "be036871-ee65-4efc-b851-630fbee91006",
+    "fields": {
+      "email": "salma.hassan@zamalekarts.eg",
+      "first_name": "Salma",
+      "last_name": "Hassan",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt04x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_04_salma.jpg",
+      "about": "Oud player and musicology researcher exploring classic Tarab and Oriental Jazz.",
+      "birth_date": "1995-01-19"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "faa7bbda-735b-476a-b5de-03e64f06bce9",
+    "fields": {
+      "email": "omar.khaled@mahrajan.eg",
+      "first_name": "Omar",
+      "last_name": "Khaled",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt05x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_05_omar.jpg",
+      "about": "Mahraganat DJ and beatmaker from Shubra turning street rhythms into festival anthems.",
+      "birth_date": "1998-05-30"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "f774be82-47dd-42a2-9d51-f37b5213e020",
+    "fields": {
+      "email": "mariam.farouk@dahabvibes.eg",
+      "first_name": "Mariam",
+      "last_name": "Farouk",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt06x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_06_mariam.jpg",
+      "about": "Festival organizer in Dahab curating acoustic sunset sessions by the Red Sea.",
+      "birth_date": "1994-09-12"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "3571432f-a7a0-45e7-81eb-d35414a07ead",
+    "fields": {
+      "email": "tarek.zaki@wustelbalad.eg",
+      "first_name": "Tarek",
+      "last_name": "Zaki",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt07x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_07_tarek.jpg",
+      "about": "Band manager and cultural cafe owner in Downtown Cairo supporting emerging talent.",
+      "birth_date": "1987-04-03"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "be15627b-76a4-4378-a968-fb8466da1162",
+    "fields": {
+      "email": "farida.soliman@gizaevents.eg",
+      "first_name": "Farida",
+      "last_name": "Soliman",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt08x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_08_farida.jpg",
+      "about": "Event producer running open-air concerts overlooking the Giza plateau and Sheikh Zayed.",
+      "birth_date": "1993-12-08"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "a3444f7e-4ef8-4136-93e7-6b81274db142",
+    "fields": {
+      "email": "karim.mansour@heliopolis.eg",
+      "first_name": "Karim",
+      "last_name": "Mansour",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt09x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_09_karim.jpg",
+      "about": "Bass guitarist and synth enthusiast from Heliopolis with a love for Maqam Prog Metal.",
+      "birth_date": "1991-06-25"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "0c94117b-ced1-4f26-9091-88218847bd7a",
+    "fields": {
+      "email": "laila.ibrahim@aswanroots.eg",
+      "first_name": "Laila",
+      "last_name": "Ibrahim",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt10x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_10_laila.jpg",
+      "about": "Vocalist and cultural activist preserving Nubian heritage music in Aswan and Cairo.",
+      "birth_date": "1997-02-14"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "e2de7eca-12f2-4e50-b296-ff57218d7cbf",
+    "fields": {
+      "email": "mostafa.gamal@cairojazz.eg",
+      "first_name": "Mostafa",
+      "last_name": "Gamal",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt11x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_11_mostafa.jpg",
+      "about": "Saxophonist and booking agent connecting Egyptian fusion bands with local venues.",
+      "birth_date": "1989-08-17"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "03ed04a1-623a-483a-bc25-5859b4e25a6f",
+    "fields": {
+      "email": "hana.elgendy@maadistudio.eg",
+      "first_name": "Hana",
+      "last_name": "El-Gendy",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt12x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_12_hana.jpg",
+      "about": "Music journalist and vlogger covering Egypt's independent music scene since 2018.",
+      "birth_date": "1999-10-01"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "045d68e3-7cf0-40c4-81a6-650f93e45b7c",
+    "fields": {
+      "email": "seif.eldin@newcairo.eg",
+      "first_name": "Seif",
+      "last_name": "El-Din",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt13x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_13_seif.jpg",
+      "about": "Trap producer and studio owner in New Cairo working with rising Arabic hip-hop artists.",
+      "birth_date": "1996-04-28"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "bf0a71bb-3d6a-4d73-b3ac-50292426c460",
+    "fields": {
+      "email": "dina.mahmoud@bahary.eg",
+      "first_name": "Dina",
+      "last_name": "Mahmoud",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt14x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_14_dina.jpg",
+      "about": "Alexandrian radio host and indie playlist curator who never misses a summer gig.",
+      "birth_date": "1994-01-07"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "2780fa26-8d53-4286-b84f-a71c5d1c7874",
+    "fields": {
+      "email": "khaled.badawy@luxorarts.eg",
+      "first_name": "Khaled",
+      "last_name": "Badawy",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt15x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_15_khaled.jpg",
+      "about": "Percussionist master of the tabla and riqq, organizing cultural nights in Luxor.",
+      "birth_date": "1988-07-11"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "e2a29636-8c45-41d9-925b-03b5b78fb775",
+    "fields": {
+      "email": "yasmine.rostum@gounafest.eg",
+      "first_name": "Yasmine",
+      "last_name": "Rostum",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt16x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_16_yasmine.jpg",
+      "about": "Hospitality and stage manager for Red Sea music festivals in El Gouna.",
+      "birth_date": "1995-03-29"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "f7088030-e93f-4bec-bd36-55868948619b",
+    "fields": {
+      "email": "sherif.shawky@dokkigear.eg",
+      "first_name": "Sherif",
+      "last_name": "Shawky",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt17x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_17_sherif.jpg",
+      "about": "Backline equipment rental specialist in Dokki keeping Cairo's loudest gigs running.",
+      "birth_date": "1986-11-23"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "85691246-fa57-4d95-9699-4c976207d879",
+    "fields": {
+      "email": "amina.kamel@qahiravibes.eg",
+      "first_name": "Amina",
+      "last_name": "Kamel",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt18x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_18_amina.jpg",
+      "about": "Qanun virtuoso blending classical Arabic scales with ambient electronic loops.",
+      "birth_date": "1998-08-04"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "64a26aeb-f09d-4512-8c3f-b31425e0f799",
+    "fields": {
+      "email": "hassan.elshafei@zamalekmusic.eg",
+      "first_name": "Hassan",
+      "last_name": "El-Shafei",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt19x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_19_hassan.jpg",
+      "about": "Electronic producer and club promoter bringing deep oriental house to the Nile banks.",
+      "birth_date": "1990-02-16"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "5f7870ea-55c6-4ae1-8bdd-887f09d15651",
+    "fields": {
+      "email": "nadia.wassef@gardencity.eg",
+      "first_name": "Nadia",
+      "last_name": "Wassef",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt20x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_20_nadia.jpg",
+      "about": "Archivist of golden-era Egyptian cinema posters and live concert photography.",
+      "birth_date": "1992-05-09"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "7334d16b-9a43-4e01-8ebe-49ac23862717",
+    "fields": {
+      "email": "ziad.tawfik@smouha.eg",
+      "first_name": "Ziad",
+      "last_name": "Tawfik",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt21x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_21_ziad.jpg",
+      "about": "Lead guitarist in an Alexandrian surf-rock outfit and avid concertgoer.",
+      "birth_date": "1997-12-19"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "ea267c96-e642-41a5-8cfc-26cfbd3b6073",
+    "fields": {
+      "email": "malak.adel@zayedcity.eg",
+      "first_name": "Malak",
+      "last_name": "Adel",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt22x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_22_malak.jpg",
+      "about": "Digital marketer for Egyptian record labels and die-hard fan of local rock bands.",
+      "birth_date": "2000-06-15"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "e968261c-fb13-4e36-90fd-0dfd1c3eb1be",
+    "fields": {
+      "email": "amr.hamdy@mokattam.eg",
+      "first_name": "Amr",
+      "last_name": "Hamdy",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt23x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_23_amr.jpg",
+      "about": "Audio technician from Mokattam with a passion for booming outdoor festival sound.",
+      "birth_date": "1993-09-27"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "e8780261-87cb-4bf4-9b41-92f5372d482e",
+    "fields": {
+      "email": "rania.fouad@korba.eg",
+      "first_name": "Rania",
+      "last_name": "Fouad",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt24x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_24_rania.jpg",
+      "about": "Violinist trained at the Cairo Opera House who moonlights in indie fusion bands.",
+      "birth_date": "1994-11-13"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "fa3e19bd-8855-4205-a92a-a393dd8628f0",
+    "fields": {
+      "email": "hazem.nabil@agouza.eg",
+      "first_name": "Hazem",
+      "last_name": "Nabil",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt25x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_25_hazem.jpg",
+      "about": "Ney flute player and Sufi music researcher based in Agouza.",
+      "birth_date": "1989-01-31"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "f1718da1-e66d-4727-83ab-6cbb0a428976",
+    "fields": {
+      "email": "reem.elsawy@mohandessin.eg",
+      "first_name": "Reem",
+      "last_name": "El-Sawy",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt26x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_26_reem.jpg",
+      "about": "Stage lighting designer crafting atmospheric visuals for Cairo live shows.",
+      "birth_date": "1996-08-21"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "26a0edb7-8370-44e7-b3d7-294ba9e80109",
+    "fields": {
+      "email": "bassem.samir@portsaid.eg",
+      "first_name": "Bassem",
+      "last_name": "Samir",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt27x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_27_bassem.jpg",
+      "about": "Simsimiyya player from the Suez Canal region bringing folk rhythms to modern stages.",
+      "birth_date": "1991-04-12"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "093c0e4d-6bdf-4434-ba9f-c8e340c5dd00",
+    "fields": {
+      "email": "mona.abaza@oldcairo.eg",
+      "first_name": "Mona",
+      "last_name": "Abaza",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt28x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_28_mona.jpg",
+      "about": "Pottery artist and cultural coordinator at Darb 1718 in Old Cairo.",
+      "birth_date": "1993-07-06"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "60ef7108-10ab-48f8-ba52-505b5d363f60",
+    "fields": {
+      "email": "walid.fathy@imbaba.eg",
+      "first_name": "Walid",
+      "last_name": "Fathy",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt29x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_29_walid.jpg",
+      "about": "Keyboardist and shaabi arranger known for lightning-fast oriental synth solos.",
+      "birth_date": "1995-10-24"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "4cb2b930-e6e8-4554-8fab-937c8c9b8a8b",
+    "fields": {
+      "email": "heba.magdy@madinaty.eg",
+      "first_name": "Heba",
+      "last_name": "Magdy",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt30x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_30_heba.jpg",
+      "about": "University student and concert vlogger documenting every weekend gig in New Cairo.",
+      "birth_date": "2002-02-09"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "a8559d70-98a2-4486-9fee-a5dda46a5554",
+    "fields": {
+      "email": "marwan.salah@montaza.eg",
+      "first_name": "Marwan",
+      "last_name": "Salah",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt31x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_31_marwan.jpg",
+      "about": "Lyricist and hip-hop head from Montaza, Alexandria.",
+      "birth_date": "1999-05-18"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "87d59841-bf87-42b0-a126-acf84f164129",
+    "fields": {
+      "email": "noha.radwan@manial.eg",
+      "first_name": "Noha",
+      "last_name": "Radwan",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt32x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_32_noha.jpg",
+      "about": "Acoustic singer-songwriter performing intimate rooftop sets across Manial and Zamalek.",
+      "birth_date": "1997-09-03"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "efa70648-9f4f-4bc2-a8d2-2f96bea87ad7",
+    "fields": {
+      "email": "ramy.essam@mansoura.eg",
+      "first_name": "Ramy",
+      "last_name": "Essam",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt33x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_33_ramy.jpg",
+      "about": "Rock vocalist originally from Mansoura with a gritty voice and revolutionary spirit.",
+      "birth_date": "1990-03-22"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "0c501d10-3120-419d-994f-99cd52496b11",
+    "fields": {
+      "email": "sara.elbakry@rehabcity.eg",
+      "first_name": "Sara",
+      "last_name": "El-Bakry",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt34x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_34_sara.jpg",
+      "about": "Playlist curator and podcaster interviewing Egypt's underground band managers.",
+      "birth_date": "1996-12-01"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "b5682ea3-75d9-4bfa-9714-93189e24215b",
+    "fields": {
+      "email": "adham.selim@sinaisoul.eg",
+      "first_name": "Adham",
+      "last_name": "Selim",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt35x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_35_adham.jpg",
+      "about": "Camp owner in Nuweiba hosting full-moon desert jam sessions.",
+      "birth_date": "1988-06-14"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "398dba20-7348-4877-a1c7-0dd0f5bbb1d0",
+    "fields": {
+      "email": "donia.ashraf@nozha.eg",
+      "first_name": "Donia",
+      "last_name": "Ashraf",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt36x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_36_donia.jpg",
+      "about": "Pop-fusion vocalist and theater performer from El-Nozha.",
+      "birth_date": "1998-01-25"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "e5d34247-ca02-4040-8bf6-164daae26ad7",
+    "fields": {
+      "email": "eslam.shiko@matareya.eg",
+      "first_name": "Eslam",
+      "last_name": "Shiko",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt37x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_37_eslam.jpg",
+      "about": "Mahraganat hype man and percussionist bringing Matareya energy to every venue.",
+      "birth_date": "1997-07-30"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "5636af33-62a8-4da3-8c69-1f8790749c96",
+    "fields": {
+      "email": "ghada.ragab@sabapasha.eg",
+      "first_name": "Ghada",
+      "last_name": "Ragab",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt38x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_38_ghada.jpg",
+      "about": "Cellist from Saba Pasha, Alexandria, performing in Tarab revival ensembles.",
+      "birth_date": "1992-10-16"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "ee4f5fae-46c0-48fe-a4ea-fe6a00cd5a31",
+    "fields": {
+      "email": "hossam.bahgat@fayoum.eg",
+      "first_name": "Hossam",
+      "last_name": "Bahgat",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt39x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_39_hossam.jpg",
+      "about": "Eco-lodge founder in Tunis Village, Fayoum, organizing desert lake concerts.",
+      "birth_date": "1985-12-28"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "7bd74bd6-ebd7-4768-b825-12a16cb78f9f",
+    "fields": {
+      "email": "injy.mokaddem@degla.eg",
+      "first_name": "Injy",
+      "last_name": "El-Mokaddem",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt40x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_40_injy.jpg",
+      "about": "Talent scout and artist relations manager based in Maadi Degla.",
+      "birth_date": "1991-08-09"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "264de91a-2250-4033-96ff-cfada8674d25",
+    "fields": {
+      "email": "kareem.aziz@sayedazeinab.eg",
+      "first_name": "Kareem",
+      "last_name": "Abdelaziz",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt41x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_41_kareem.jpg",
+      "about": "Traditional brass player keeping Egyptian street wedding bands alive.",
+      "birth_date": "1994-04-05"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "7aaece00-ae94-4461-961c-98c6087f3651",
+    "fields": {
+      "email": "lobna.asal@tagamoa.eg",
+      "first_name": "Lobna",
+      "last_name": "Asal",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt42x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_42_lobna.jpg",
+      "about": "Merchandise designer creating Pharaonic and Arabic calligraphy band tees.",
+      "birth_date": "1999-11-20"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "23e19111-c534-44c5-b6eb-7be8ccc7f3d8",
+    "fields": {
+      "email": "maged.kedwany@assuit.eg",
+      "first_name": "Maged",
+      "last_name": "El-Kedwany",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt43x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_43_maged.jpg",
+      "about": "Upper Egyptian folk music enthusiast and frequent traveler for Cairo festivals.",
+      "birth_date": "1987-09-15"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "4f998271-52a5-48ce-b944-f924f6ea58d6",
+    "fields": {
+      "email": "nesma.mahgoub@operacairo.eg",
+      "first_name": "Nesma",
+      "last_name": "Mahgoub",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt44x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_44_nesma.jpg",
+      "about": "Powerhouse vocalist trained in both Western opera and classic Arabic maqamat.",
+      "birth_date": "1995-06-02"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "0eff0ecd-061b-45c9-8afa-c205a6cdfd17",
+    "fields": {
+      "email": "osama.elbasha@roxy.eg",
+      "first_name": "Osama",
+      "last_name": "El-Basha",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt45x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_45_osama.jpg",
+      "about": "Record store owner in Roxy, Heliopolis, trading rare Egyptian cassettes and vinyl.",
+      "birth_date": "1984-02-27"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "e5690c18-9bb1-4004-9aa7-47e44b5b1cc3",
+    "fields": {
+      "email": "perihan.zaki@katameya.eg",
+      "first_name": "Perihan",
+      "last_name": "Zaki",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt46x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_46_perihan.jpg",
+      "about": "VIP event coordinator and avid supporter of Oriental Jazz nights.",
+      "birth_date": "1993-05-11"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "e5e36e74-fad4-4f5d-833c-8b9137136eac",
+    "fields": {
+      "email": "qasem.elnubi@philae.eg",
+      "first_name": "Qasem",
+      "last_name": "El-Nubi",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt47x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_47_qasem.jpg",
+      "about": "Duff drummer and boat captain from Aswan sharing Nubian rhythms with the world.",
+      "birth_date": "1990-10-08"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "399c4acb-c027-4d92-9a6f-53a52f4048e8",
+    "fields": {
+      "email": "rasha.elgamal@sanstefano.eg",
+      "first_name": "Rasha",
+      "last_name": "El-Gamal",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt48x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_48_rasha.jpg",
+      "about": "Concert promoter in San Stefano, Alexandria, specializing in winter indoor shows.",
+      "birth_date": "1992-01-14"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "4f9cb92b-e706-48ae-af53-5228a9f42aa6",
+    "fields": {
+      "email": "tamer.wagdy@arden.eg",
+      "first_name": "Tamer",
+      "last_name": "Wagdy",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt49x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_49_tamer.jpg",
+      "about": "Guitarist and music producer crafting catchy Egyptian pop-rock hooks.",
+      "birth_date": "1996-03-07"
+    }
+  },
+  {
+    "model": "directory_app.user",
+    "pk": "78bfa098-32e7-4250-b83a-02df33345137",
+    "fields": {
+      "email": "zeina.reda@khankhalili.eg",
+      "first_name": "Zeina",
+      "last_name": "Reda",
+      "password_hash": "$2b$12$EgYpT2026GigsHashSalt50x9KpLmNqRsTuVwXyZ0123456789abcd",
+      "profile_image": "https://cdn.cairogigs.eg/avatars/user_50_zeina.jpg",
+      "about": "Cultural tour guide and darbuka player who lives for Sufi nights in Islamic Cairo.",
+      "birth_date": "1998-09-19"
+    }
+  },
+  {
+    "model": "directory_app.venue",
+    "pk": "91c7edb2-58ad-482b-95bf-58743900992e",
+    "fields": {
+      "address": "End of 26th of July St, Zamalek, Cairo",
+      "name": "El Sawy Culturewheel River Stage",
+      "capacity": 1200,
+      "promoter": "ce90e462-4b5c-4978-8378-323c278367a7"
+    }
+  },
+  {
+    "model": "directory_app.venue",
+    "pk": "f777ee1e-d204-4890-95b2-1192a1510e2a",
+    "fields": {
+      "address": "197 26th of July Corridor, Agouza, Giza",
+      "name": "Cairo Jazz Station Agouza",
+      "capacity": 350,
+      "promoter": "e2de7eca-12f2-4e50-b296-ff57218d7cbf"
+    }
+  },
+  {
+    "model": "directory_app.venue",
+    "pk": "612456eb-19e5-4ef3-ad8f-0e55778ef467",
+    "fields": {
+      "address": "Corniche El-Nil, El-Shatby, Alexandria",
+      "name": "Bibliotheca Plaza Amphitheatre",
+      "capacity": 2500,
+      "promoter": "94e55e01-702b-4591-89fb-1426cfecf701"
+    }
+  },
+  {
+    "model": "directory_app.venue",
+    "pk": "d9992f13-40c6-4fa4-880f-fa4a6cb832fc",
+    "fields": {
+      "address": "Kasr El-Sham'e St, Fustat, Old Cairo",
+      "name": "Darb 1718 Open Air Courtyard",
+      "capacity": 800,
+      "promoter": "093c0e4d-6bdf-4434-ba9f-c8e340c5dd00"
+    }
+  },
+  {
+    "model": "directory_app.venue",
+    "pk": "a5a6b94f-546e-4b00-be9c-caaacafdbdbe",
+    "fields": {
+      "address": "Salah Salem St, El-Darb El-Ahmar, Cairo",
+      "name": "Al-Azhar Park Citadel View Stage",
+      "capacity": 3000,
+      "promoter": "be15627b-76a4-4378-a968-fb8466da1162"
+    }
+  },
+  {
+    "model": "directory_app.venue",
+    "pk": "c6f1ce58-66ae-4c64-bd91-bbe2c24ac7e4",
+    "fields": {
+      "address": "Abu Galum Coastal Trail, Dahab, South Sinai",
+      "name": "Blue Hole Desert Canyon Stage",
+      "capacity": 600,
+      "promoter": "f774be82-47dd-42a2-9d51-f37b5213e020"
+    }
+  },
+  {
+    "model": "directory_app.venue",
+    "pk": "2d1f9904-0a49-449b-b0a9-84e564c45e1f",
+    "fields": {
+      "address": "Corniche El-Nil, Shallal Road, Aswan",
+      "name": "Philae Island Nile Pavilion",
+      "capacity": 950,
+      "promoter": "0c94117b-ced1-4f26-9091-88218847bd7a"
+    }
+  },
+  {
+    "model": "directory_app.venue",
+    "pk": "0d32a625-0737-492a-98a1-d4fc0a00770d",
+    "fields": {
+      "address": "Open Air Mall, Madinaty, New Cairo",
+      "name": "Boom Room Open Air Rooftop",
+      "capacity": 1500,
+      "promoter": "045d68e3-7cf0-40c4-81a6-650f93e45b7c"
+    }
+  },
+  {
+    "model": "directory_app.venue",
+    "pk": "e2a2d1b4-df06-43d4-8911-7db7e9ad3f12",
+    "fields": {
+      "address": "24 Talaat Harb St, Downtown Cairo",
+      "name": "Wust El-Balad Underground Hall",
+      "capacity": 450,
+      "promoter": "3571432f-a7a0-45e7-81eb-d35414a07ead"
+    }
+  },
+  {
+    "model": "directory_app.venue",
+    "pk": "62d5b9d9-0a17-4d86-9214-8cf8ec0e2dff",
+    "fields": {
+      "address": "El-Horreya Rd, Sheikh Zayed City, Giza",
+      "name": "Zed Park Grand Arena",
+      "capacity": 5000,
+      "promoter": "be15627b-76a4-4378-a968-fb8466da1162"
+    }
+  },
+  {
+    "model": "directory_app.venue",
+    "pk": "3121eb4c-ade5-488c-9c70-d0af4db38567",
+    "fields": {
+      "address": "Abu Tig Marina North Basin, El Gouna, Red Sea",
+      "name": "Abu Tig Marina Lagoon Stage",
+      "capacity": 1800,
+      "promoter": "e2a29636-8c45-41d9-925b-03b5b78fb775"
+    }
+  },
+  {
+    "model": "directory_app.venue",
+    "pk": "516ad1ff-87ed-437a-991d-c5bf0f5c343f",
+    "fields": {
+      "address": "Qaitbay Citadel Promenade, Anfoushi, Alexandria",
+      "name": "Anfoushi Sea Breeze Theater",
+      "capacity": 1100,
+      "promoter": "399c4acb-c027-4d92-9a6f-53a52f4048e8"
+    }
+  },
+  {
+    "model": "directory_app.venue",
+    "pk": "3d7389b4-60c5-4a71-b73c-3ebfeda13f5e",
+    "fields": {
+      "address": "Al-Gezira Ferry Rd, West Bank, Luxor",
+      "name": "West Bank Oasis Courtyard",
+      "capacity": 700,
+      "promoter": "2780fa26-8d53-4286-b84f-a71c5d1c7874"
+    }
+  },
+  {
+    "model": "directory_app.venue",
+    "pk": "d6e3cce2-15cc-4633-b472-e774f3fe78d4",
+    "fields": {
+      "address": "Lake Qarun Shore Rd, Tunis Village, Fayoum",
+      "name": "Tunis Village Pottery Dome",
+      "capacity": 500,
+      "promoter": "ee4f5fae-46c0-48fe-a4ea-fe6a00cd5a31"
+    }
+  },
+  {
+    "model": "directory_app.venue",
+    "pk": "8ade5a56-9b18-4473-9c15-924462426164",
+    "fields": {
+      "address": "18 Baghdad St, El-Korba, Heliopolis, Cairo",
+      "name": "Korba Heritage Rooftop",
+      "capacity": 400,
+      "promoter": "0eff0ecd-061b-45c9-8afa-c205a6cdfd17"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "e5b1e39a-bedc-4362-87e2-cae02a526fd9",
+    "fields": {
+      "name": "Abnaa El-Nil",
+      "manager": "3571432f-a7a0-45e7-81eb-d35414a07ead",
+      "genre": "4c5f5ea7-dcd1-47de-a747-04d34995e349",
+      "description": "Five-piece Cairo indie rock band blending poetic street lyrics with soaring electric guitars.",
+      "date_created": "2017-04-15"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "05dcc375-fd0c-4bd8-b4aa-bd0037e81aad",
+    "fields": {
+      "name": "Koshary Knights",
+      "manager": "faa7bbda-735b-476a-b5de-03e64f06bce9",
+      "genre": "3c0cd432-1a09-4038-95c8-27c29528748c",
+      "description": "Explosive electro-shaabi and Mahraganat crew from Shubra known for relentless bass drops.",
+      "date_created": "2020-09-10"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "263ef8c7-5807-4d13-9c7f-57e7de7d3ff6",
+    "fields": {
+      "name": "Sawt El-Qahira",
+      "manager": "e2de7eca-12f2-4e50-b296-ff57218d7cbf",
+      "genre": "dbe018ac-9584-4bd6-9fb5-0531c071a7d0",
+      "description": "Oriental jazz sextet weaving quarter-tone trumpet and oud improvisations over swing grooves.",
+      "date_created": "2016-11-22"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "bb6247cb-dcf5-40f4-85ca-c0231f4910cd",
+    "fields": {
+      "name": "Alexandria Lighthouse Syndicate",
+      "manager": "94e55e01-702b-4591-89fb-1426cfecf701",
+      "genre": "0c78d048-46ef-4a3f-bd74-09547d0909e0",
+      "description": "Mediterranean synth-rock and surf-pop collective born on the corniche of Alexandria.",
+      "date_created": "2018-06-01"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "645d0129-a20f-4b7d-bc86-a775698fb8d1",
+    "fields": {
+      "name": "Nubian Sun Ensemble",
+      "manager": "0c94117b-ced1-4f26-9091-88218847bd7a",
+      "genre": "3d131d5a-2819-4f0e-b34c-cd88316899fe",
+      "description": "Aswan-based heritage fusion band celebrating Nubian pentatonic grooves and duff percussion.",
+      "date_created": "2015-02-18"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "764d9c45-d768-4e61-bddf-dff43871ec0e",
+    "fields": {
+      "name": "Microbus Beats",
+      "manager": "e5d34247-ca02-4040-8bf6-164daae26ad7",
+      "genre": "3c0cd432-1a09-4038-95c8-27c29528748c",
+      "description": "High-octane street percussion and electronic Mahraganat duo capturing Cairo rush-hour energy.",
+      "date_created": "2021-03-05"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "3ff86c50-2fda-471d-bc70-8b9b00f0cec6",
+    "fields": {
+      "name": "Khan El-Khalili Groove",
+      "manager": "fa3e19bd-8855-4205-a92a-a393dd8628f0",
+      "genre": "f7da198a-9931-4c0d-b05e-6ac866770520",
+      "description": "Mystic Sufi electronica project combining ney flutes, frame drums, and deep modular synths.",
+      "date_created": "2019-08-14"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "7d9f9f79-1174-467b-8698-70ece9549b99",
+    "fields": {
+      "name": "Sinai Stargazers",
+      "manager": "f774be82-47dd-42a2-9d51-f37b5213e020",
+      "genre": "16e97cb9-9ce7-42c3-9bc6-abc2b4832a4c",
+      "description": "Bedouin desert blues and acoustic psychedelic jam band from the mountains of Dahab.",
+      "date_created": "2018-10-30"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "a8020746-aaa2-47d2-91aa-39c7614275d3",
+    "fields": {
+      "name": "Zamalek Midnight Quartet",
+      "manager": "be036871-ee65-4efc-b851-630fbee91006",
+      "genre": "dbe018ac-9584-4bd6-9fb5-0531c071a7d0",
+      "description": "Intimate late-night jazz and tarab-fusion quartet featuring qanun, upright bass, and sax.",
+      "date_created": "2020-01-12"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "0ee3bec7-9c0a-4b96-bd5d-90c5af7ab28a",
+    "fields": {
+      "name": "Mahraganat El-Harafeesh",
+      "manager": "60ef7108-10ab-48f8-ba52-505b5d363f60",
+      "genre": "edc91431-b9ef-44be-8671-61a0147df135",
+      "description": "Modern shaabi powerhouse reviving classic Egyptian neighborhood brass and accordion hooks.",
+      "date_created": "2019-05-19"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "5730134f-5094-4da8-9a17-163c6321b7f1",
+    "fields": {
+      "name": "Papyrus & Distortion",
+      "manager": "a3444f7e-4ef8-4136-93e7-6b81274db142",
+      "genre": "6025bc28-7792-4c9d-9265-3487b8291770",
+      "description": "Progressive metal band from Heliopolis uniting Pharaonic storytelling with heavy maqam riffs.",
+      "date_created": "2017-09-25"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "5b526f54-7560-4e66-8b02-7c5966944b1c",
+    "fields": {
+      "name": "Dahab Coral Dub",
+      "manager": "b5682ea3-75d9-4bfa-9714-93189e24215b",
+      "genre": "66331bd4-1578-4b03-a2e3-8cc803ab88f6",
+      "description": "Red Sea roots reggae and dub collective infused with Egyptian tabla and coastal basslines.",
+      "date_created": "2021-07-08"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "c1b83f3b-81d4-4e38-ad34-b99eb43cda25",
+    "fields": {
+      "name": "Karnak Temple Echoes",
+      "manager": "2780fa26-8d53-4286-b84f-a71c5d1c7874",
+      "genre": "f7da198a-9931-4c0d-b05e-6ac866770520",
+      "description": "Upper Egyptian ambient-folk and ritual percussion troupe inspired by ancient Theban temples.",
+      "date_created": "2016-03-11"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "7da6f9a6-f58c-41bd-b169-433515136ac8",
+    "fields": {
+      "name": "El-Maadi Basement",
+      "manager": "00932621-ce4f-47bd-a01e-71a1996cd95d",
+      "genre": "4c5f5ea7-dcd1-47de-a747-04d34995e349",
+      "description": "Garage rock and alternative Arabic post-punk quartet rehearsing in Maadi Degla.",
+      "date_created": "2022-02-20"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "1e1f2f4a-d86f-463e-bae5-bd94cc8251e4",
+    "fields": {
+      "name": "Zaytouna Sufi Project",
+      "manager": "78bfa098-32e7-4250-b83a-02df33345137",
+      "genre": "f7da198a-9931-4c0d-b05e-6ac866770520",
+      "description": "Spiritual vocal and darbuka ensemble performing modern arrangements of classic Egyptian Mawlid chants.",
+      "date_created": "2018-12-03"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "7b53a8be-5348-4291-84ab-c4b5953302b4",
+    "fields": {
+      "name": "Bahary Wave Riders",
+      "manager": "bf0a71bb-3d6a-4d73-b3ac-50292426c460",
+      "genre": "0c78d048-46ef-4a3f-bd74-09547d0909e0",
+      "description": "Alexandrian indie-folk and simsimiyya band singing tales of fishermen and winter waves.",
+      "date_created": "2019-11-17"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "70e5631a-9f18-4bd3-b521-6751cdd9ebcd",
+    "fields": {
+      "name": "Felucca Pharaohs",
+      "manager": "045d68e3-7cf0-40c4-81a6-650f93e45b7c",
+      "genre": "ea9c0e52-bad8-4bed-b900-f859d35548c0",
+      "description": "Hard-hitting Arabic hip-hop and trap collective representing New Cairo and Giza.",
+      "date_created": "2021-08-29"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "86863010-9ca7-4e6b-b394-22265342bfb1",
+    "fields": {
+      "name": "Mokattam Cliff Rockers",
+      "manager": "e968261c-fb13-4e36-90fd-0dfd1c3eb1be",
+      "genre": "6025bc28-7792-4c9d-9265-3487b8291770",
+      "description": "Heavy rock and oriental metal outfit delivering thunderous riffs from the cliffs of Mokattam.",
+      "date_created": "2020-04-04"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "c9de9621-3ff2-4dfc-87d1-5b037b1a2f3d",
+    "fields": {
+      "name": "Oud & Overdrive",
+      "manager": "85691246-fa57-4d95-9699-4c976207d879",
+      "genre": "4c5f5ea7-dcd1-47de-a747-04d34995e349",
+      "description": "Experimental Cairo fusion group pairing amplified electric oud with indie rock drums.",
+      "date_created": "2019-02-14"
+    }
+  },
+  {
+    "model": "directory_app.band",
+    "pk": "65140c9a-6aee-4912-88de-d3be85216010",
+    "fields": {
+      "name": "Kawkab El-Sharq Revival Orchestra",
+      "manager": "4f998271-52a5-48ce-b944-f924f6ea58d6",
+      "genre": "e0656024-a8d1-4043-8a4c-fcf77a54a731",
+      "description": "Twelve-piece neo-tarab chamber orchestra reimagining 1960s Egyptian classics for young audiences.",
+      "date_created": "2015-10-06"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "a1bb54aa-ae48-48e7-b56b-52e3223410b7",
+    "fields": {
+      "venue": "91c7edb2-58ad-482b-95bf-58743900992e",
+      "date": "2026-04-10",
+      "name": "Layali El-Qahira Indie Fest",
+      "genre": "4c5f5ea7-dcd1-47de-a747-04d34995e349",
+      "status": "Completed"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "158453af-01e8-416e-b32f-9124e741cc7e",
+    "fields": {
+      "venue": "f777ee1e-d204-4890-95b2-1192a1510e2a",
+      "date": "2026-05-15",
+      "name": "Zamalek Nile Breeze Jazz Night",
+      "genre": "dbe018ac-9584-4bd6-9fb5-0531c071a7d0",
+      "status": "Completed"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "c8e710ff-d6a8-4904-a713-a22ce0008676",
+    "fields": {
+      "venue": "612456eb-19e5-4ef3-ad8f-0e55778ef467",
+      "date": "2026-06-20",
+      "name": "Mediterranean Soundwaves Alexandria",
+      "genre": "0c78d048-46ef-4a3f-bd74-09547d0909e0",
+      "status": "Completed"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "2a8b92db-8bc5-4442-8849-ccc77db68b69",
+    "fields": {
+      "venue": "d9992f13-40c6-4fa4-880f-fa4a6cb832fc",
+      "date": "2026-07-02",
+      "name": "Fustat Moonlit Sufi Session",
+      "genre": "f7da198a-9931-4c0d-b05e-6ac866770520",
+      "status": "Completed"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "d73f2bc0-b642-47e4-a5f5-2de611b3326c",
+    "fields": {
+      "venue": "a5a6b94f-546e-4b00-be9c-caaacafdbdbe",
+      "date": "2026-07-18",
+      "name": "Citadel Sunset Rock Panorama",
+      "genre": "4c5f5ea7-dcd1-47de-a747-04d34995e349",
+      "status": "Completed"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "5bab1667-84ce-4c97-98a4-98b3768c04ae",
+    "fields": {
+      "venue": "c6f1ce58-66ae-4c64-bd91-bbe2c24ac7e4",
+      "date": "2026-08-01",
+      "name": "Sinai Full Moon Desert Jam",
+      "genre": "16e97cb9-9ce7-42c3-9bc6-abc2b4832a4c",
+      "status": "Completed"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "974cecd2-0f92-4e36-8cd6-f482109a4753",
+    "fields": {
+      "venue": "2d1f9904-0a49-449b-b0a9-84e564c45e1f",
+      "date": "2026-08-14",
+      "name": "Aswan Golden Nile Rhythms",
+      "genre": "3d131d5a-2819-4f0e-b34c-cd88316899fe",
+      "status": "Completed"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "c95e1825-c13f-4925-952c-123816da7251",
+    "fields": {
+      "venue": "0d32a625-0737-492a-98a1-d4fc0a00770d",
+      "date": "2026-09-04",
+      "name": "New Cairo Trap & Bass Showdown",
+      "genre": "ea9c0e52-bad8-4bed-b900-f859d35548c0",
+      "status": "Completed"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "30111607-8925-4b48-8c8c-52e1e36612b4",
+    "fields": {
+      "venue": "e2a2d1b4-df06-43d4-8911-7db7e9ad3f12",
+      "date": "2026-09-19",
+      "name": "Wust El-Balad Underground Showcase",
+      "genre": "4c5f5ea7-dcd1-47de-a747-04d34995e349",
+      "status": "Completed"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "e05d02c5-fe72-4d5b-a22a-e1c694306527",
+    "fields": {
+      "venue": "62d5b9d9-0a17-4d86-9214-8cf8ec0e2dff",
+      "date": "2026-10-02",
+      "name": "Sheikh Zayed Mega Mahraganat Carnival",
+      "genre": "3c0cd432-1a09-4038-95c8-27c29528748c",
+      "status": "Completed"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "41f18693-9cab-4a7f-8b3f-d5071e05e95d",
+    "fields": {
+      "venue": "3121eb4c-ade5-488c-9c70-d0af4db38567",
+      "date": "2026-10-16",
+      "name": "El Gouna Red Sea Reggae Splash",
+      "genre": "66331bd4-1578-4b03-a2e3-8cc803ab88f6",
+      "status": "Completed"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "50239d8b-0f4f-47af-ab27-df99f16ea14a",
+    "fields": {
+      "venue": "516ad1ff-87ed-437a-991d-c5bf0f5c343f",
+      "date": "2026-10-23",
+      "name": "Qaitbay Autumn Acoustic Breeze",
+      "genre": "0c78d048-46ef-4a3f-bd74-09547d0909e0",
+      "status": "Completed"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "f68ec5dd-b5a4-465b-a0a9-2c0cab27fddd",
+    "fields": {
+      "venue": "3d7389b4-60c5-4a71-b73c-3ebfeda13f5e",
+      "date": "2026-10-30",
+      "name": "Luxor West Bank Tarab Under The Stars",
+      "genre": "e0656024-a8d1-4043-8a4c-fcf77a54a731",
+      "status": "Completed"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "0f1db998-ee57-4c20-8404-982caccdc7dc",
+    "fields": {
+      "venue": "d6e3cce2-15cc-4633-b472-e774f3fe78d4",
+      "date": "2026-11-06",
+      "name": "Fayoum Oasis Lakefront Sessions",
+      "genre": "f7da198a-9931-4c0d-b05e-6ac866770520",
+      "status": "Scheduled"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "d48a4ec8-524c-4417-83ff-de04aada29e3",
+    "fields": {
+      "venue": "8ade5a56-9b18-4473-9c15-924462426164",
+      "date": "2026-11-12",
+      "name": "Korba Rooftop Oriental Fusion Night",
+      "genre": "dbe018ac-9584-4bd6-9fb5-0531c071a7d0",
+      "status": "Scheduled"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "d72b8aa1-a951-47fa-bf93-c42b7eab2bfe",
+    "fields": {
+      "venue": "91c7edb2-58ad-482b-95bf-58743900992e",
+      "date": "2026-11-19",
+      "name": "El Sawy Autumn Rock Marathon",
+      "genre": "4c5f5ea7-dcd1-47de-a747-04d34995e349",
+      "status": "Sold Out"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "28768780-48aa-450c-a858-8ec73e12208e",
+    "fields": {
+      "venue": "e2a2d1b4-df06-43d4-8911-7db7e9ad3f12",
+      "date": "2026-11-26",
+      "name": "Pharaohs of Metal Cairo Awakening",
+      "genre": "6025bc28-7792-4c9d-9265-3487b8291770",
+      "status": "Scheduled"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "f99711f3-d9eb-4607-af63-261d69e9585b",
+    "fields": {
+      "venue": "a5a6b94f-546e-4b00-be9c-caaacafdbdbe",
+      "date": "2026-12-03",
+      "name": "Shubra Street Beats Live Extravaganza",
+      "genre": "3c0cd432-1a09-4038-95c8-27c29528748c",
+      "status": "Scheduled"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "330b1e91-6c64-4446-bebd-c1710df4a6a4",
+    "fields": {
+      "venue": "2d1f9904-0a49-449b-b0a9-84e564c45e1f",
+      "date": "2026-12-10",
+      "name": "Nubian Warmth Winter Concert",
+      "genre": "3d131d5a-2819-4f0e-b34c-cd88316899fe",
+      "status": "Scheduled"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "88016fe8-42a7-4bb4-bffc-69beb506f5c8",
+    "fields": {
+      "venue": "612456eb-19e5-4ef3-ad8f-0e55778ef467",
+      "date": "2026-12-17",
+      "name": "Alexandria Winter Rain Indie Night",
+      "genre": "0c78d048-46ef-4a3f-bd74-09547d0909e0",
+      "status": "Sold Out"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "9c0b6add-2878-436a-9191-79eb40cf5c88",
+    "fields": {
+      "venue": "c6f1ce58-66ae-4c64-bd91-bbe2c24ac7e4",
+      "date": "2026-12-24",
+      "name": "Dahab Bedouin Campfire Blues",
+      "genre": "16e97cb9-9ce7-42c3-9bc6-abc2b4832a4c",
+      "status": "Scheduled"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "56d63480-4390-4c5f-a45e-1cd23e4649fb",
+    "fields": {
+      "venue": "62d5b9d9-0a17-4d86-9214-8cf8ec0e2dff",
+      "date": "2026-12-31",
+      "name": "Cairo New Year Eve Mega Bash",
+      "genre": "4c5f5ea7-dcd1-47de-a747-04d34995e349",
+      "status": "Sold Out"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "cefbda56-f80b-4a49-9c32-824114415602",
+    "fields": {
+      "venue": "d9992f13-40c6-4fa4-880f-fa4a6cb832fc",
+      "date": "2027-01-08",
+      "name": "Darb 1718 Shaabi Heritage Revival",
+      "genre": "edc91431-b9ef-44be-8671-61a0147df135",
+      "status": "Scheduled"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "b7548328-84d6-45b4-8697-45c28ca73083",
+    "fields": {
+      "venue": "0d32a625-0737-492a-98a1-d4fc0a00770d",
+      "date": "2027-01-15",
+      "name": "Madinaty Open Air Hip-Hop Cypher",
+      "genre": "ea9c0e52-bad8-4bed-b900-f859d35548c0",
+      "status": "Scheduled"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "cfc43619-83d7-4f08-bbc2-8b84c0b61f42",
+    "fields": {
+      "venue": "f777ee1e-d204-4890-95b2-1192a1510e2a",
+      "date": "2027-01-22",
+      "name": "Agouza Midnight Maqam Jam",
+      "genre": "dbe018ac-9584-4bd6-9fb5-0531c071a7d0",
+      "status": "Scheduled"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "2740bbd2-2592-4320-872e-3f2d83afad90",
+    "fields": {
+      "venue": "3d7389b4-60c5-4a71-b73c-3ebfeda13f5e",
+      "date": "2027-02-05",
+      "name": "Luxor Temple Echoes Festival",
+      "genre": "f7da198a-9931-4c0d-b05e-6ac866770520",
+      "status": "Postponed"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "7b02c5d5-52cc-4555-abb5-7be9d183dbb0",
+    "fields": {
+      "venue": "516ad1ff-87ed-437a-991d-c5bf0f5c343f",
+      "date": "2027-02-12",
+      "name": "Anfoushi Simsimiyya & Surf Night",
+      "genre": "0c78d048-46ef-4a3f-bd74-09547d0909e0",
+      "status": "Scheduled"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "992cc974-6fcd-4409-8453-5db8606f49cb",
+    "fields": {
+      "venue": "8ade5a56-9b18-4473-9c15-924462426164",
+      "date": "2027-02-19",
+      "name": "Heliopolis Prog & Oud Convergence",
+      "genre": "6025bc28-7792-4c9d-9265-3487b8291770",
+      "status": "Cancelled"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "50dffa1b-5394-4951-97a3-0e8b53f58844",
+    "fields": {
+      "venue": "3121eb4c-ade5-488c-9c70-d0af4db38567",
+      "date": "2027-03-05",
+      "name": "Red Sea Spring Dub Vibration",
+      "genre": "66331bd4-1578-4b03-a2e3-8cc803ab88f6",
+      "status": "Scheduled"
+    }
+  },
+  {
+    "model": "directory_app.gig",
+    "pk": "0792b062-5ed5-43da-b0eb-d55e5868161a",
+    "fields": {
+      "venue": "91c7edb2-58ad-482b-95bf-58743900992e",
+      "date": "2027-03-19",
+      "name": "Umm Kulthum Tribute Symphony Night",
+      "genre": "e0656024-a8d1-4043-8a4c-fcf77a54a731",
+      "status": "Sold Out"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "a1bb54aa-ae48-48e7-b56b-52e3223410b7",
+      "e5b1e39a-bedc-4362-87e2-cae02a526fd9"
+    ],
+    "fields": {
+      "gig": "a1bb54aa-ae48-48e7-b56b-52e3223410b7",
+      "band": "e5b1e39a-bedc-4362-87e2-cae02a526fd9",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "a1bb54aa-ae48-48e7-b56b-52e3223410b7",
+      "7d9f9f79-1174-467b-8698-70ece9549b99"
+    ],
+    "fields": {
+      "gig": "a1bb54aa-ae48-48e7-b56b-52e3223410b7",
+      "band": "7d9f9f79-1174-467b-8698-70ece9549b99",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "158453af-01e8-416e-b32f-9124e741cc7e",
+      "05dcc375-fd0c-4bd8-b4aa-bd0037e81aad"
+    ],
+    "fields": {
+      "gig": "158453af-01e8-416e-b32f-9124e741cc7e",
+      "band": "05dcc375-fd0c-4bd8-b4aa-bd0037e81aad",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "158453af-01e8-416e-b32f-9124e741cc7e",
+      "a8020746-aaa2-47d2-91aa-39c7614275d3"
+    ],
+    "fields": {
+      "gig": "158453af-01e8-416e-b32f-9124e741cc7e",
+      "band": "a8020746-aaa2-47d2-91aa-39c7614275d3",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "c8e710ff-d6a8-4904-a713-a22ce0008676",
+      "263ef8c7-5807-4d13-9c7f-57e7de7d3ff6"
+    ],
+    "fields": {
+      "gig": "c8e710ff-d6a8-4904-a713-a22ce0008676",
+      "band": "263ef8c7-5807-4d13-9c7f-57e7de7d3ff6",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "c8e710ff-d6a8-4904-a713-a22ce0008676",
+      "0ee3bec7-9c0a-4b96-bd5d-90c5af7ab28a"
+    ],
+    "fields": {
+      "gig": "c8e710ff-d6a8-4904-a713-a22ce0008676",
+      "band": "0ee3bec7-9c0a-4b96-bd5d-90c5af7ab28a",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "2a8b92db-8bc5-4442-8849-ccc77db68b69",
+      "bb6247cb-dcf5-40f4-85ca-c0231f4910cd"
+    ],
+    "fields": {
+      "gig": "2a8b92db-8bc5-4442-8849-ccc77db68b69",
+      "band": "bb6247cb-dcf5-40f4-85ca-c0231f4910cd",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "2a8b92db-8bc5-4442-8849-ccc77db68b69",
+      "5730134f-5094-4da8-9a17-163c6321b7f1"
+    ],
+    "fields": {
+      "gig": "2a8b92db-8bc5-4442-8849-ccc77db68b69",
+      "band": "5730134f-5094-4da8-9a17-163c6321b7f1",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "d73f2bc0-b642-47e4-a5f5-2de611b3326c",
+      "645d0129-a20f-4b7d-bc86-a775698fb8d1"
+    ],
+    "fields": {
+      "gig": "d73f2bc0-b642-47e4-a5f5-2de611b3326c",
+      "band": "645d0129-a20f-4b7d-bc86-a775698fb8d1",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "d73f2bc0-b642-47e4-a5f5-2de611b3326c",
+      "5b526f54-7560-4e66-8b02-7c5966944b1c"
+    ],
+    "fields": {
+      "gig": "d73f2bc0-b642-47e4-a5f5-2de611b3326c",
+      "band": "5b526f54-7560-4e66-8b02-7c5966944b1c",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "5bab1667-84ce-4c97-98a4-98b3768c04ae",
+      "764d9c45-d768-4e61-bddf-dff43871ec0e"
+    ],
+    "fields": {
+      "gig": "5bab1667-84ce-4c97-98a4-98b3768c04ae",
+      "band": "764d9c45-d768-4e61-bddf-dff43871ec0e",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "5bab1667-84ce-4c97-98a4-98b3768c04ae",
+      "c1b83f3b-81d4-4e38-ad34-b99eb43cda25"
+    ],
+    "fields": {
+      "gig": "5bab1667-84ce-4c97-98a4-98b3768c04ae",
+      "band": "c1b83f3b-81d4-4e38-ad34-b99eb43cda25",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "974cecd2-0f92-4e36-8cd6-f482109a4753",
+      "3ff86c50-2fda-471d-bc70-8b9b00f0cec6"
+    ],
+    "fields": {
+      "gig": "974cecd2-0f92-4e36-8cd6-f482109a4753",
+      "band": "3ff86c50-2fda-471d-bc70-8b9b00f0cec6",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "974cecd2-0f92-4e36-8cd6-f482109a4753",
+      "7da6f9a6-f58c-41bd-b169-433515136ac8"
+    ],
+    "fields": {
+      "gig": "974cecd2-0f92-4e36-8cd6-f482109a4753",
+      "band": "7da6f9a6-f58c-41bd-b169-433515136ac8",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "c95e1825-c13f-4925-952c-123816da7251",
+      "7d9f9f79-1174-467b-8698-70ece9549b99"
+    ],
+    "fields": {
+      "gig": "c95e1825-c13f-4925-952c-123816da7251",
+      "band": "7d9f9f79-1174-467b-8698-70ece9549b99",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "c95e1825-c13f-4925-952c-123816da7251",
+      "1e1f2f4a-d86f-463e-bae5-bd94cc8251e4"
+    ],
+    "fields": {
+      "gig": "c95e1825-c13f-4925-952c-123816da7251",
+      "band": "1e1f2f4a-d86f-463e-bae5-bd94cc8251e4",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "30111607-8925-4b48-8c8c-52e1e36612b4",
+      "a8020746-aaa2-47d2-91aa-39c7614275d3"
+    ],
+    "fields": {
+      "gig": "30111607-8925-4b48-8c8c-52e1e36612b4",
+      "band": "a8020746-aaa2-47d2-91aa-39c7614275d3",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "30111607-8925-4b48-8c8c-52e1e36612b4",
+      "7b53a8be-5348-4291-84ab-c4b5953302b4"
+    ],
+    "fields": {
+      "gig": "30111607-8925-4b48-8c8c-52e1e36612b4",
+      "band": "7b53a8be-5348-4291-84ab-c4b5953302b4",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "e05d02c5-fe72-4d5b-a22a-e1c694306527",
+      "0ee3bec7-9c0a-4b96-bd5d-90c5af7ab28a"
+    ],
+    "fields": {
+      "gig": "e05d02c5-fe72-4d5b-a22a-e1c694306527",
+      "band": "0ee3bec7-9c0a-4b96-bd5d-90c5af7ab28a",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "e05d02c5-fe72-4d5b-a22a-e1c694306527",
+      "70e5631a-9f18-4bd3-b521-6751cdd9ebcd"
+    ],
+    "fields": {
+      "gig": "e05d02c5-fe72-4d5b-a22a-e1c694306527",
+      "band": "70e5631a-9f18-4bd3-b521-6751cdd9ebcd",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "41f18693-9cab-4a7f-8b3f-d5071e05e95d",
+      "5730134f-5094-4da8-9a17-163c6321b7f1"
+    ],
+    "fields": {
+      "gig": "41f18693-9cab-4a7f-8b3f-d5071e05e95d",
+      "band": "5730134f-5094-4da8-9a17-163c6321b7f1",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "41f18693-9cab-4a7f-8b3f-d5071e05e95d",
+      "86863010-9ca7-4e6b-b394-22265342bfb1"
+    ],
+    "fields": {
+      "gig": "41f18693-9cab-4a7f-8b3f-d5071e05e95d",
+      "band": "86863010-9ca7-4e6b-b394-22265342bfb1",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "50239d8b-0f4f-47af-ab27-df99f16ea14a",
+      "5b526f54-7560-4e66-8b02-7c5966944b1c"
+    ],
+    "fields": {
+      "gig": "50239d8b-0f4f-47af-ab27-df99f16ea14a",
+      "band": "5b526f54-7560-4e66-8b02-7c5966944b1c",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "50239d8b-0f4f-47af-ab27-df99f16ea14a",
+      "c9de9621-3ff2-4dfc-87d1-5b037b1a2f3d"
+    ],
+    "fields": {
+      "gig": "50239d8b-0f4f-47af-ab27-df99f16ea14a",
+      "band": "c9de9621-3ff2-4dfc-87d1-5b037b1a2f3d",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "f68ec5dd-b5a4-465b-a0a9-2c0cab27fddd",
+      "c1b83f3b-81d4-4e38-ad34-b99eb43cda25"
+    ],
+    "fields": {
+      "gig": "f68ec5dd-b5a4-465b-a0a9-2c0cab27fddd",
+      "band": "c1b83f3b-81d4-4e38-ad34-b99eb43cda25",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "f68ec5dd-b5a4-465b-a0a9-2c0cab27fddd",
+      "65140c9a-6aee-4912-88de-d3be85216010"
+    ],
+    "fields": {
+      "gig": "f68ec5dd-b5a4-465b-a0a9-2c0cab27fddd",
+      "band": "65140c9a-6aee-4912-88de-d3be85216010",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Performed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "0f1db998-ee57-4c20-8404-982caccdc7dc",
+      "7da6f9a6-f58c-41bd-b169-433515136ac8"
+    ],
+    "fields": {
+      "gig": "0f1db998-ee57-4c20-8404-982caccdc7dc",
+      "band": "7da6f9a6-f58c-41bd-b169-433515136ac8",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "0f1db998-ee57-4c20-8404-982caccdc7dc",
+      "e5b1e39a-bedc-4362-87e2-cae02a526fd9"
+    ],
+    "fields": {
+      "gig": "0f1db998-ee57-4c20-8404-982caccdc7dc",
+      "band": "e5b1e39a-bedc-4362-87e2-cae02a526fd9",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "d48a4ec8-524c-4417-83ff-de04aada29e3",
+      "1e1f2f4a-d86f-463e-bae5-bd94cc8251e4"
+    ],
+    "fields": {
+      "gig": "d48a4ec8-524c-4417-83ff-de04aada29e3",
+      "band": "1e1f2f4a-d86f-463e-bae5-bd94cc8251e4",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "d48a4ec8-524c-4417-83ff-de04aada29e3",
+      "05dcc375-fd0c-4bd8-b4aa-bd0037e81aad"
+    ],
+    "fields": {
+      "gig": "d48a4ec8-524c-4417-83ff-de04aada29e3",
+      "band": "05dcc375-fd0c-4bd8-b4aa-bd0037e81aad",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "d72b8aa1-a951-47fa-bf93-c42b7eab2bfe",
+      "7b53a8be-5348-4291-84ab-c4b5953302b4"
+    ],
+    "fields": {
+      "gig": "d72b8aa1-a951-47fa-bf93-c42b7eab2bfe",
+      "band": "7b53a8be-5348-4291-84ab-c4b5953302b4",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "d72b8aa1-a951-47fa-bf93-c42b7eab2bfe",
+      "263ef8c7-5807-4d13-9c7f-57e7de7d3ff6"
+    ],
+    "fields": {
+      "gig": "d72b8aa1-a951-47fa-bf93-c42b7eab2bfe",
+      "band": "263ef8c7-5807-4d13-9c7f-57e7de7d3ff6",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "28768780-48aa-450c-a858-8ec73e12208e",
+      "70e5631a-9f18-4bd3-b521-6751cdd9ebcd"
+    ],
+    "fields": {
+      "gig": "28768780-48aa-450c-a858-8ec73e12208e",
+      "band": "70e5631a-9f18-4bd3-b521-6751cdd9ebcd",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "28768780-48aa-450c-a858-8ec73e12208e",
+      "bb6247cb-dcf5-40f4-85ca-c0231f4910cd"
+    ],
+    "fields": {
+      "gig": "28768780-48aa-450c-a858-8ec73e12208e",
+      "band": "bb6247cb-dcf5-40f4-85ca-c0231f4910cd",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "f99711f3-d9eb-4607-af63-261d69e9585b",
+      "86863010-9ca7-4e6b-b394-22265342bfb1"
+    ],
+    "fields": {
+      "gig": "f99711f3-d9eb-4607-af63-261d69e9585b",
+      "band": "86863010-9ca7-4e6b-b394-22265342bfb1",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "f99711f3-d9eb-4607-af63-261d69e9585b",
+      "645d0129-a20f-4b7d-bc86-a775698fb8d1"
+    ],
+    "fields": {
+      "gig": "f99711f3-d9eb-4607-af63-261d69e9585b",
+      "band": "645d0129-a20f-4b7d-bc86-a775698fb8d1",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "330b1e91-6c64-4446-bebd-c1710df4a6a4",
+      "c9de9621-3ff2-4dfc-87d1-5b037b1a2f3d"
+    ],
+    "fields": {
+      "gig": "330b1e91-6c64-4446-bebd-c1710df4a6a4",
+      "band": "c9de9621-3ff2-4dfc-87d1-5b037b1a2f3d",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "330b1e91-6c64-4446-bebd-c1710df4a6a4",
+      "764d9c45-d768-4e61-bddf-dff43871ec0e"
+    ],
+    "fields": {
+      "gig": "330b1e91-6c64-4446-bebd-c1710df4a6a4",
+      "band": "764d9c45-d768-4e61-bddf-dff43871ec0e",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "88016fe8-42a7-4bb4-bffc-69beb506f5c8",
+      "65140c9a-6aee-4912-88de-d3be85216010"
+    ],
+    "fields": {
+      "gig": "88016fe8-42a7-4bb4-bffc-69beb506f5c8",
+      "band": "65140c9a-6aee-4912-88de-d3be85216010",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "88016fe8-42a7-4bb4-bffc-69beb506f5c8",
+      "3ff86c50-2fda-471d-bc70-8b9b00f0cec6"
+    ],
+    "fields": {
+      "gig": "88016fe8-42a7-4bb4-bffc-69beb506f5c8",
+      "band": "3ff86c50-2fda-471d-bc70-8b9b00f0cec6",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "9c0b6add-2878-436a-9191-79eb40cf5c88",
+      "e5b1e39a-bedc-4362-87e2-cae02a526fd9"
+    ],
+    "fields": {
+      "gig": "9c0b6add-2878-436a-9191-79eb40cf5c88",
+      "band": "e5b1e39a-bedc-4362-87e2-cae02a526fd9",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "9c0b6add-2878-436a-9191-79eb40cf5c88",
+      "7d9f9f79-1174-467b-8698-70ece9549b99"
+    ],
+    "fields": {
+      "gig": "9c0b6add-2878-436a-9191-79eb40cf5c88",
+      "band": "7d9f9f79-1174-467b-8698-70ece9549b99",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "56d63480-4390-4c5f-a45e-1cd23e4649fb",
+      "05dcc375-fd0c-4bd8-b4aa-bd0037e81aad"
+    ],
+    "fields": {
+      "gig": "56d63480-4390-4c5f-a45e-1cd23e4649fb",
+      "band": "05dcc375-fd0c-4bd8-b4aa-bd0037e81aad",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "56d63480-4390-4c5f-a45e-1cd23e4649fb",
+      "a8020746-aaa2-47d2-91aa-39c7614275d3"
+    ],
+    "fields": {
+      "gig": "56d63480-4390-4c5f-a45e-1cd23e4649fb",
+      "band": "a8020746-aaa2-47d2-91aa-39c7614275d3",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "cefbda56-f80b-4a49-9c32-824114415602",
+      "263ef8c7-5807-4d13-9c7f-57e7de7d3ff6"
+    ],
+    "fields": {
+      "gig": "cefbda56-f80b-4a49-9c32-824114415602",
+      "band": "263ef8c7-5807-4d13-9c7f-57e7de7d3ff6",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "cefbda56-f80b-4a49-9c32-824114415602",
+      "0ee3bec7-9c0a-4b96-bd5d-90c5af7ab28a"
+    ],
+    "fields": {
+      "gig": "cefbda56-f80b-4a49-9c32-824114415602",
+      "band": "0ee3bec7-9c0a-4b96-bd5d-90c5af7ab28a",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "b7548328-84d6-45b4-8697-45c28ca73083",
+      "bb6247cb-dcf5-40f4-85ca-c0231f4910cd"
+    ],
+    "fields": {
+      "gig": "b7548328-84d6-45b4-8697-45c28ca73083",
+      "band": "bb6247cb-dcf5-40f4-85ca-c0231f4910cd",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "b7548328-84d6-45b4-8697-45c28ca73083",
+      "5730134f-5094-4da8-9a17-163c6321b7f1"
+    ],
+    "fields": {
+      "gig": "b7548328-84d6-45b4-8697-45c28ca73083",
+      "band": "5730134f-5094-4da8-9a17-163c6321b7f1",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "cfc43619-83d7-4f08-bbc2-8b84c0b61f42",
+      "645d0129-a20f-4b7d-bc86-a775698fb8d1"
+    ],
+    "fields": {
+      "gig": "cfc43619-83d7-4f08-bbc2-8b84c0b61f42",
+      "band": "645d0129-a20f-4b7d-bc86-a775698fb8d1",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "cfc43619-83d7-4f08-bbc2-8b84c0b61f42",
+      "5b526f54-7560-4e66-8b02-7c5966944b1c"
+    ],
+    "fields": {
+      "gig": "cfc43619-83d7-4f08-bbc2-8b84c0b61f42",
+      "band": "5b526f54-7560-4e66-8b02-7c5966944b1c",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "2740bbd2-2592-4320-872e-3f2d83afad90",
+      "764d9c45-d768-4e61-bddf-dff43871ec0e"
+    ],
+    "fields": {
+      "gig": "2740bbd2-2592-4320-872e-3f2d83afad90",
+      "band": "764d9c45-d768-4e61-bddf-dff43871ec0e",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "2740bbd2-2592-4320-872e-3f2d83afad90",
+      "c1b83f3b-81d4-4e38-ad34-b99eb43cda25"
+    ],
+    "fields": {
+      "gig": "2740bbd2-2592-4320-872e-3f2d83afad90",
+      "band": "c1b83f3b-81d4-4e38-ad34-b99eb43cda25",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "7b02c5d5-52cc-4555-abb5-7be9d183dbb0",
+      "3ff86c50-2fda-471d-bc70-8b9b00f0cec6"
+    ],
+    "fields": {
+      "gig": "7b02c5d5-52cc-4555-abb5-7be9d183dbb0",
+      "band": "3ff86c50-2fda-471d-bc70-8b9b00f0cec6",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "7b02c5d5-52cc-4555-abb5-7be9d183dbb0",
+      "7da6f9a6-f58c-41bd-b169-433515136ac8"
+    ],
+    "fields": {
+      "gig": "7b02c5d5-52cc-4555-abb5-7be9d183dbb0",
+      "band": "7da6f9a6-f58c-41bd-b169-433515136ac8",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "992cc974-6fcd-4409-8453-5db8606f49cb",
+      "7d9f9f79-1174-467b-8698-70ece9549b99"
+    ],
+    "fields": {
+      "gig": "992cc974-6fcd-4409-8453-5db8606f49cb",
+      "band": "7d9f9f79-1174-467b-8698-70ece9549b99",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Cancelled"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "992cc974-6fcd-4409-8453-5db8606f49cb",
+      "1e1f2f4a-d86f-463e-bae5-bd94cc8251e4"
+    ],
+    "fields": {
+      "gig": "992cc974-6fcd-4409-8453-5db8606f49cb",
+      "band": "1e1f2f4a-d86f-463e-bae5-bd94cc8251e4",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Cancelled"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "50dffa1b-5394-4951-97a3-0e8b53f58844",
+      "a8020746-aaa2-47d2-91aa-39c7614275d3"
+    ],
+    "fields": {
+      "gig": "50dffa1b-5394-4951-97a3-0e8b53f58844",
+      "band": "a8020746-aaa2-47d2-91aa-39c7614275d3",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "50dffa1b-5394-4951-97a3-0e8b53f58844",
+      "7b53a8be-5348-4291-84ab-c4b5953302b4"
+    ],
+    "fields": {
+      "gig": "50dffa1b-5394-4951-97a3-0e8b53f58844",
+      "band": "7b53a8be-5348-4291-84ab-c4b5953302b4",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "0792b062-5ed5-43da-b0eb-d55e5868161a",
+      "0ee3bec7-9c0a-4b96-bd5d-90c5af7ab28a"
+    ],
+    "fields": {
+      "gig": "0792b062-5ed5-43da-b0eb-d55e5868161a",
+      "band": "0ee3bec7-9c0a-4b96-bd5d-90c5af7ab28a",
+      "role": "Opening Act",
+      "slot_order": 1,
+      "status": "Confirmed"
+    }
+  },
+  {
+    "model": "directory_app.playing",
+    "pk": [
+      "0792b062-5ed5-43da-b0eb-d55e5868161a",
+      "70e5631a-9f18-4bd3-b521-6751cdd9ebcd"
+    ],
+    "fields": {
+      "gig": "0792b062-5ed5-43da-b0eb-d55e5868161a",
+      "band": "70e5631a-9f18-4bd3-b521-6751cdd9ebcd",
+      "role": "Headliner",
+      "slot_order": 2,
+      "status": "Confirmed"
+    }
+  }
+]

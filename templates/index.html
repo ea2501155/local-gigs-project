@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<section class="hero-banner text-center">
+ <div class="container">
+  <h1 class="display-4">Find your next live night out</h1>
+  <p class="lead">Upcoming gigs, venue details and band bookings in one place.</p>
+  <img class="hero-wave" src="{% static 'soundwave/images/hero-wave.svg' %}" alt="">
+  <a class="btn btn-brand btn-lg" href="{% url 'gig_list' %}">Browse all gigs</a>
+ </div>
+</section>
+<section class="container my-5" aria-labelledby="headliners">
+ <h2 id="headliners" class="section-title">Headliner Gigs</h2>
+ <div class="row g-4">
+  {% for gig in gigs %}
+   {% cycle 'soundwave/images/pexels-hans-eiskonen-3333610-15260791.jpg' 'soundwave/images/pexels-theshuttervision-11974580.jpg' 'soundwave/images/pexels-cottonbro-9419405.jpg' 'soundwave/images/pexels-aleksandr-neplokhov-486399-2601189.jpg' as gig_photo silent %}
+   {% include "gig_card.html" with gig=gig photo=gig_photo only %}
+  {% empty %}
+   <p>No headliner gigs are listed yet.</p>
+  {% endfor %}
+ </div>
+</section>
+<section class="container my-5" aria-labelledby="who">
+ <h2 id="who" class="section-title">Who is it for?</h2>
+ <div class="row g-4">
+  <article class="col-12 col-md-4"><div class="card h-100 p-3"><h3 class="h5">Weekend Fans</h3><p class="mb-0">Scroll upcoming gigs by date and genre on your phone.</p></div></article>
+  <article class="col-12 col-md-4"><div class="card h-100 p-3"><h3 class="h5">Band Managers</h3><p class="mb-0">Check capacity, address and promoter contact before booking.</p></div></article>
+  <article class="col-12 col-md-4"><div class="card h-100 p-3"><h3 class="h5">Venue Promoters</h3><p class="mb-0">Review band requests and schedule gigs.</p></div></article>
+ </div>
+</section>
+{% endblock %}

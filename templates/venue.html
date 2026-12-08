@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% load static %}
+
+{% block title %}Venues{% endblock %}
+
+{% block content %}
+<nav aria-label="Breadcrumb" class="container mt-3">
+ <ol class="breadcrumb mb-0"><li class="breadcrumb-item"><a href="{% url 'index' %}">Home</a></li><li class="breadcrumb-item"><a href="{% url 'gig_list' %}">Gig Feed</a></li><li class="breadcrumb-item active" aria-current="page">Venues</li></ol>
+</nav>
+<section class="container my-4" aria-labelledby="vh">
+ <h1 id="vh" class="section-title">Venues &amp; Bands</h1>
+ <div class="row g-4">
+  {% for venue in venues %}
+   <article class="col-12 col-lg-6" id="venue-{{ venue.pk }}">
+    <div class="card venue-card h-100"><div class="card-body p-4">
+     {% cycle 'soundwave/images/pexels-cottonbro-9419405.jpg' 'soundwave/images/pexels-lizolda99-9938788.jpg' 'soundwave/images/pexels-eenesfaruk-11549331.jpg' as venue_photo silent %}
+     <img class="img-fluid rounded mb-3" src="{% static venue_photo %}" alt="" loading="lazy">
+     <h2 class="h4">{{ venue.name }}</h2>
+     <dl class="mb-3">
+      <dt>Address</dt><dd>{{ venue.address }}</dd>
+      <dt>Capacity</dt><dd>{{ venue.capacity }}</dd>
+      <dt>Promoter contact</dt><dd>{% if venue.promoter %}{{ venue.promoter.first_name }}{% if venue.promoter.last_name %} {{ venue.promoter.last_name }}{% endif %}{% else %}Unlisted{% endif %}</dd>
+     </dl>
+     <h3 class="h6">Bands playing here</h3>
+     <ul class="list-group list-group-flush mb-3">
+      {% for gig in venue.gigs.all %}
+       <li class="list-group-item d-flex justify-content-between flex-wrap gap-2">
+        <div>
+         <strong>{{ gig.name }}</strong>{% if gig.genre %} ({{ gig.genre.genre_name }}){% endif %}
+         {% for slot in gig.lineup %}
+          {% if slot.band.name != gig.name %}<div>{{ slot.band.name }}</div>{% endif %}
+         {% endfor %}
+        </div>
+        <time datetime="{{ gig.date|date:'Y-m-d' }}">{{ gig.date|date:"D j M Y" }}</time>
+       </li>
+      {% empty %}
+       <li class="list-group-item">No gigs are listed for this venue.</li>
+      {% endfor %}
+     </ul>
+     <a class="btn btn-brand" href="{% url 'booking_request' %}?venue={{ venue.pk }}">Request to play here</a>
+    </div></div>
+   </article>
+  {% empty %}
+   <p>No venues are listed yet.</p>
+  {% endfor %}
+ </div>
+</section>
+{% endblock %}
